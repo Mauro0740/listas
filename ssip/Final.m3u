@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://raw.githubusercontent.com/Puticastillo/EPGCL/refs/heads/main/smithers/guia-de-programacion.xml?sincompresion,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz" x-tvg-url="https://raw.githubusercontent.com/Puticastillo/EPGCL/refs/heads/main/smithers/guia-de-programacion.xml?sincompresion,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz"
+Nn#EXTM3U url-tvg="https://raw.githubusercontent.com/Puticastillo/EPGCL/refs/heads/main/smithers/guia-de-programacion.xml?sincompresion,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz" x-tvg-url="https://raw.githubusercontent.com/Puticastillo/EPGCL/refs/heads/main/smithers/guia-de-programacion.xml?sincompresion,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz"
 
 #EXTINF:-1 type="stream" channelId="1745" group-title="Nacionales", La Red
 http://45.166.73.251:4000/play/a04k/index.m3u8
@@ -216,8 +216,8 @@ https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8?hls
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Mauro0740/listas/refs/heads/main/Logos/dsports.jpg" group-title="Deporte" tvg-country="CL", DSports
 http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8?hls
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Mauro0740/listas/refs/heads/main/Logos/dsports2.png" group-title="Deporte" tvg-country="CL", DSports 2
-http://181.205.205.170:8888/play/a0x6/index.m3u8?hls
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Mauro0740/listas/refs/heads/main/Logos/dsports2.png" group-title="Deporte" tvg-country="CL", Dsport 2
+http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8?hls
 
 #EXTINF:-1 type="stream" channelId="1263" group-title="Deporte" tvg-country="CL", ESPN
 http://170.247.204.9:8000/play/a04p/index.m3u8u?hls
