@@ -97,7 +97,7 @@ http://38.7.197.119:4000/play/a00j/index.m3u8?hls
 http://45.232.210.1:18000/play/a08p/index.m3u8?hls
 
 #EXTINF:-1 type="stream" channelId="64" group-title="General", Cinecanal
-http://38.210.3.64:8090/play/a0iy?hls
+http://170.247.204.9:8000/play/a01s/index.m3u8u?hls
 
 #EXTINF:-1 type="stream" channelId="1326" group-title="General", Cinemax
 http://38.210.3.64:8090/play/a0gt?hls
