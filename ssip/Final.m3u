@@ -88,7 +88,7 @@ http://45.232.210.1:18000/play/a08y/index.m3u8?hls
 http://38.7.195.44:8000/play/a0d6?hls
 
 #EXTINF:-1 type="stream" channelId="2501" group-title="General" tvg-country="MX", AMC
-http://186.33.57.66:9000/play/a09g/index.m3u8?hls
+http://170.247.204.9:8000/play/a0a9/index.m3u8u?hls
 
 #EXTINF:-1 type="stream" channelId="1573" group-title="General", AXN
 http://38.7.197.119:4000/play/a00j/index.m3u8?hls
