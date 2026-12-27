@@ -126,9 +126,6 @@ http://38.224.48.4:8000/play/a0ww/index.m3u8?hls
 #EXTINF:0 type="stream" channelId="333" group-title="General" tvg-country="CL", Golden
 http://45.5.118.152:8000/play/a03p/index.m3u8?hls
 
-#EXTINF:-1 type="stream" channelId="2502" group-title="General", Golden Edge
-http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8
-
 #EXTINF:-1 type="stream" channelId="1330" group-title="General", HBO
 https://streaming.onnethn.com/HBO/playlist.m3u8?hls
 
