@@ -235,7 +235,7 @@ http://170.247.204.9:8000/play/a0c5/index.m3u8u?hls
 http://170.247.204.9:8000/play/a01u/index.m3u8u?hls
 
 #EXTINF:-1 type="stream" channelId="4668" group-title="Deporte" tvg-country="CL", TNT Sports
-http://190.119.205.14:8000/play/a11f/index.m3u8?hls
+http://192.141.98.91:8000/play/a1ya/index.m3u8?hls
 
 #EXTINF:-1 type="stream" channelId="4668" group-title="Deporte" tvg-country="CL", TNT Sports Premiun
 http://170.247.204.9:8000/play/a00e/index.m3u8u?hls
