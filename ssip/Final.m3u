@@ -433,7 +433,7 @@ https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8?hls
 http://38.252.208.34:40000/play/a0at/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Mauro0740/listas/refs/heads/main/Logos/dsports2.png" group-title="Deporte" tvg-country="CL", Dsport 2
-http://181.78.42.158:8060/play/a0es/index.m3u8?hls
+http://38.252.208.34:40000/play/a0l5/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Mauro0740/listas/refs/heads/main/Logos/dsports2.png" group-title="Deporte" tvg-country="CL", Dsport +
 http://38.252.208.34:40000/play/a0l7/index.m3u8?hls
