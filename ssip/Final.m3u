@@ -117,9 +117,6 @@ https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master
 #EXTINF:-1 tvg-id="ENTFamily" tvg-name="ENT Family" tvg-logo="https://static.elektamedia.com/ch/entf.png" group-title="General" tvg-country="CL", ENT family
 https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8?hls
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Mauro0740/listas/refs/heads/main/Logos/FMHFAMILY.png" group-title="General", FMH Family
-http://45.181.120.147:9800/play/080/index.m3u8?hls
-
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Mauro0740/listas/refs/heads/main/Logos/FMHmovies.png" group-title="General", FMH Movie
 http://45.186.254.75:8000/play/a07j/index.m3u8?hls
 
