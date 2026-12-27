@@ -66,9 +66,6 @@ http://45.232.210.1:18000/play/a08j/index.m3u8?hls
 #EXTINF:-1 type="stream" channelId="19" group-title="Infantil", Disney
 http://45.166.93.156:9999/play/a0f3/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Mauro0740/listas/refs/heads/main/Logos/FMHkids.png" group-title="Infantil" tvg-country="CL", FMH Kids
-http://45.181.120.147:9800/play/081/index.m3u8?hls
-
 #EXTINF:-1 type="stream" channelId="41" group-title="Infantil" audio-track="spa" tvg-country="CL" size="Small", Nickelodeon
 http://38.224.231.176:8000/play/a02x/index.m3u8?hls
 
@@ -76,7 +73,7 @@ http://38.224.231.176:8000/play/a02x/index.m3u8?hls
 http://45.232.210.1:18000/play/a0bg/index.m3u8?hls
 
 #EXTINF:-1 type="stream" channelId="2639" group-title="Infantil", Tooncast
-http://45.166.73.251:4000/play/a03z/index.m3u8?hls
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8?hls
 
 #EXTINF:-1 type="stream" channelId="1208" group-title="General", A&E
 http://45.232.210.1:18000/play/a08y/index.m3u8?hls
@@ -124,7 +121,7 @@ https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.
 http://45.181.120.147:9800/play/080/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Mauro0740/listas/refs/heads/main/Logos/FMHmovies.png" group-title="General", FMH Movie
-http://45.160.13.201:8000/play/094?hls
+http://45.186.254.75:8000/play/a07j/index.m3u8?hls
 
 #EXTINF:-1 type="stream" channelId="1304" group-title="General", FX
 http://38.224.48.4:8000/play/a0ww/index.m3u8
@@ -136,7 +133,7 @@ http://45.181.120.147:9800/play/086/index.m3u8?hls
 http://45.160.13.201:8000/play/113
 
 #EXTINF:-1 type="stream" channelId="1330" group-title="General", HBO
-http://177.53.153.21:8000/play/a11t/index.m3u8?hls
+https://streaming.onnethn.com/HBO/playlist.m3u8?hls
 
 #EXTINF:-1 type="stream" channelId="935" group-title="General", HBO 2
 http://45.232.210.1:18000/play/a08f/index.m3u8?hls
