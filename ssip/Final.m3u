@@ -435,6 +435,9 @@ http://38.252.208.34:40000/play/a0at/index.m3u8?hls
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Mauro0740/listas/refs/heads/main/Logos/dsports2.png" group-title="Deporte" tvg-country="CL", Dsport 2
 http://181.78.42.158:8060/play/a0es/index.m3u8?hls
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Mauro0740/listas/refs/heads/main/Logos/dsports2.png" group-title="Deporte" tvg-country="CL", Dsport +
+http://38.252.208.34:40000/play/a0l7/index.m3u8?hls
+
 #EXTINF:-1 type="stream" channelId="1263" group-title="Deporte" tvg-country="CL", ESPN
 http://170.247.204.9:8000/play/a04p/index.m3u8u?hls
 
