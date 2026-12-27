@@ -141,17 +141,11 @@ http://45.232.210.1:18000/play/a08f/index.m3u8?hls
 #EXTINF:-1 type="stream" channelId="2584" group-title="General", HBO Family
 http://45.232.210.1:18000/play/a08i/index.m3u8?hls
 
-#EXTINF:-1 type="stream" channelId="2725" group-title="General", HBO Mundi
-http://190.95.60.228:12061/play/a36h?hls
-
 #EXTINF:-1 type="stream" channelId="2585" group-title="General" tvg-country="CL", HBO Plus
 http://45.232.210.1:18000/play/a08g/index.m3u8?hls
 
 #EXTINF:-1 type="stream" channelId="361" group-title="General", HBO Pop
 http://186.33.57.68:9000/play/a09i/index.m3u8?hls
-
-#EXTINF:-1 type="stream" channelId="2583" group-title="General", HBO Signature
-http://38.210.3.64:8090/play/a0ht?hls
 
 #EXTINF:-1 type="stream" channelId="2587" group-title="General", HBO Xtreme
 http://179.1.158.52:8000/play/a0dn/index.m3u8
