@@ -136,7 +136,7 @@ http://181.224.255.210:8001/play/a0qv/index.m3u8?hls
 http://38.236.104.163:51002/play/a09n/index.m3u8
 
 #EXTINF:-1 type="stream" channelId="1330" group-title="General", HBO
-https://streaming.onnethn.com/HBO/playlist.m3u8?hls
+http://186.148.196.100:8000/play/a002?hls
 
 #EXTINF:-1 type="stream" channelId="935" group-title="General", HBO 2
 http://45.232.210.1:18000/play/a08f/index.m3u8?hls
@@ -214,9 +214,6 @@ https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8?hls
 http://38.252.208.34:40000/play/a0at/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Mauro0740/listas/refs/heads/main/Logos/dsports2.png" group-title="Deporte" tvg-country="CL", Dsport 2
-http://38.252.208.34:40000/play/a0l5/index.m3u8?hls
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Mauro0740/listas/refs/heads/main/Logos/dsports2.png" group-title="Deporte" tvg-country="CL", Dsport 24
 http://38.187.7.251:8000/play/a0i3/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/Mauro0740/listas/refs/heads/main/Logos/dsports2.png" group-title="Deporte" tvg-country="CL", Dsport +
